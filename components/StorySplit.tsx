@@ -174,7 +174,7 @@ export const StorySplit: React.FC = () => {
             />
 
             <MicroVideoCard
-              videoSrc="https://videos.pexels.com/video-files/3015510/3015510-hd_1920_1080_24fps.mp4"
+              videoSrc="/videos/estate-harvest.mp4"
               poster="https://surprisecoffee.in/wp-content/uploads/2021/10/WhatsApp-Image-2021-10-11-at-11.47.43-AM.jpeg"
               category="Special Blends Collection"
               title="The Western Ghats Bird Series"

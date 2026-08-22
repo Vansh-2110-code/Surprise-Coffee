@@ -115,7 +115,7 @@ export const PRODUCTS: Product[] = [
       coarse: 'French Press, Percolator, Chemex, Cold Brew'
     },
     image: 'https://surprisecoffee.in/wp-content/uploads/2023/04/olive-n.png',
-    videoPreview: 'https://videos.pexels.com/video-files/3015510/3015510-hd_1920_1080_24fps.mp4',
+    videoPreview: '/videos/estate-harvest.mp4',
     badge: '100% Arabica Signature',
     flavorProfile: {
       acidity: 78,
@@ -195,7 +195,7 @@ export const PRODUCTS: Product[] = [
       coarse: 'French Press, Percolator, Chemex, Cold Brew'
     },
     image: 'https://surprisecoffee.in/wp-content/uploads/2023/04/red-n.png',
-    videoPreview: 'https://videos.pexels.com/video-files/3015510/3015510-hd_1920_1080_24fps.mp4',
+    videoPreview: '/videos/estate-harvest.mp4',
     badge: 'Rich Bodied Roast',
     flavorProfile: {
       acidity: 62,
@@ -275,7 +275,7 @@ export const PRODUCTS: Product[] = [
       coarse: 'French Press Kaapi'
     },
     image: 'https://surprisecoffee.in/wp-content/uploads/2022/10/500-web.png',
-    videoPreview: 'https://videos.pexels.com/video-files/3015510/3015510-hd_1920_1080_24fps.mp4',
+    videoPreview: '/videos/estate-harvest.mp4',
     badge: 'Top Bestseller Filter Kaapi',
     flavorProfile: {
       acidity: 45,
@@ -350,7 +350,7 @@ export const PRODUCTS: Product[] = [
     description: 'Our 50 gms pack is ideal for your trial. A pocket-friendly buy for the experience of awesomeness before you go for a bigger pack.',
     story: 'Experience the signature taste of Surprise Coffee without commitment. Yields 6-8 authentic cups of traditional filter coffee.',
     image: 'https://surprisecoffee.in/wp-content/uploads/2022/10/200-web.png',
-    videoPreview: 'https://videos.pexels.com/video-files/3015510/3015510-hd_1920_1080_24fps.mp4',
+    videoPreview: '/videos/estate-harvest.mp4',
     badge: 'Pocket Trial Pack',
     flavorProfile: {
       acidity: 45,
@@ -421,7 +421,7 @@ export const PRODUCTS: Product[] = [
     description: 'Special promotional bundle featuring two 200g pouches and one 500g pouch. Provides optimal flexibility for freshness and daily brewing.',
     story: 'Keep the 500g pouch in your kitchen pantry while carrying a fresh 200g bag on weekend trips or gifting to loved ones.',
     image: 'https://surprisecoffee.in/wp-content/uploads/2022/10/200-x-500-web.png',
-    videoPreview: 'https://videos.pexels.com/video-files/3015510/3015510-hd_1920_1080_24fps.mp4',
+    videoPreview: '/videos/estate-harvest.mp4',
     badge: 'Save ₹35 • Best Value Bundle',
     flavorProfile: {
       acidity: 45,
@@ -493,7 +493,7 @@ export const PRODUCTS: Product[] = [
     description: 'Five individual 200g packs. Open one at a time to maintain peak bean aroma and essential oils from the first day to the last.',
     story: 'Eliminates flavor degradation from repeated bag opening. Each 200g pouch delivers restaurant-quality frothy filter coffee.',
     image: 'https://surprisecoffee.in/wp-content/uploads/2022/10/200X5-Web.png',
-    videoPreview: 'https://videos.pexels.com/video-files/3015510/3015510-hd_1920_1080_24fps.mp4',
+    videoPreview: '/videos/estate-harvest.mp4',
     badge: 'Save ₹39 • 5x Freshness Pack',
     flavorProfile: {
       acidity: 45,
@@ -597,7 +597,7 @@ export const ORIGIN_REGIONS: OriginRegion[] = [
     harvestSeason: 'December – March (Robusta & Arabica)',
     keyVarietals: ['Robusta Parchment', 'S.274', 'Arabica S.795'],
     partnerSince: '2010',
-    heroVideo: 'https://videos.pexels.com/video-files/3015510/3015510-hd_1920_1080_24fps.mp4',
+    heroVideo: '/videos/estate-harvest.mp4',
     heroImage: 'https://surprisecoffee.in/wp-content/uploads/2021/10/WhatsApp-Image-2021-10-11-at-11.38.57-AM.jpeg',
     description: 'The lush, evergreen rainforest belt of Coorg and Sakleshpur provides an abundance of rainfall, fertile volcanic soil, and multi-tiered shade where coffee beans grow alongside cardamom, black pepper, and orange groves.',
     producerHighlight: {
