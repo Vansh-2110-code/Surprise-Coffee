@@ -30,9 +30,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSearch }) => {
   }, []);
 
   const navLinks = [
-    { label: 'Special Blends', href: '#products' },
-    { label: 'Filter Coffee', href: '#products' },
-    { label: 'Value Combos', href: '#products' },
+    { label: 'Products', href: '#products' },
     { label: 'Our Story', href: '#our-story' },
     { label: 'Hassan Roastery', href: '#roastery' },
     { label: 'How to Brew', href: '#brew-guide' },
@@ -44,10 +42,10 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSearch }) => {
         className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${
           isScrolled
             ? 'bg-onyx-950/95 backdrop-blur-md border-b border-amber-900/30 py-2.5 shadow-2xl'
-            : 'bg-gradient-to-b from-black/95 via-black/60 to-transparent py-3 sm:py-4'
+            : 'bg-gradient-to-b from-black/95 via-black/60 to-transparent py-3.5 sm:py-4'
         }`}
       >
-        <div className="w-full px-3 sm:px-6 lg:px-8 xl:px-10 flex items-center justify-between gap-2 sm:gap-4">
+        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-10 flex items-center justify-between gap-4">
           {/* Brand Logo & Mark */}
           <a
             href="#"
@@ -77,7 +75,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSearch }) => {
           </a>
 
           {/* Desktop Navigation Links */}
-          <nav className="hidden xl:flex items-center space-x-5 2xl:space-x-7 text-[11px] 2xl:text-xs uppercase tracking-widest font-medium text-sand-200 shrink-0">
+          <nav className="hidden lg:flex items-center space-x-6 xl:space-x-8 text-xs uppercase tracking-widest font-medium text-sand-200 shrink-0">
             {navLinks.map(link => (
               <a
                 key={link.label}
@@ -86,19 +84,6 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSearch }) => {
               >
                 {link.label}
                 <span className="absolute bottom-0 left-0 w-0 h-[1.5px] bg-gold-400 transition-all duration-300 group-hover:w-full" />
-              </a>
-            ))}
-          </nav>
-
-          {/* Mid-screen compact Navigation Links (1024px to 1280px) */}
-          <nav className="hidden lg:flex xl:hidden items-center space-x-4 text-[10.5px] uppercase tracking-wider font-medium text-sand-200 shrink-0">
-            {navLinks.slice(0, 4).map(link => (
-              <a
-                key={link.label}
-                href={link.href}
-                className="relative py-1 hover:text-gold-300 transition-colors whitespace-nowrap"
-              >
-                {link.label}
               </a>
             ))}
           </nav>
