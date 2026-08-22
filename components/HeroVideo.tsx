@@ -11,7 +11,7 @@ export const HeroVideo: React.FC = () => {
   const [videoLoaded, setVideoLoaded] = useState(false);
   const { isAmbientPaused, toggleAmbientVideos } = useVideoContext();
 
-  const heroVideoSrc = 'https://videos.pexels.com/video-files/3015514/3015514-hd_1920_1080_24fps.mp4';
+  const heroVideoSrc = '/videos/hero-video.mp4';
   const heroPoster = 'https://surprisecoffee.in/wp-content/uploads/2021/10/WhatsApp-Image-2021-10-23-at-1.17.48-PM.jpeg';
 
   return (
