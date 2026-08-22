@@ -575,7 +575,7 @@ export const ORIGIN_REGIONS: OriginRegion[] = [
     harvestSeason: 'Year-Round Small-Batch Roasting',
     keyVarietals: ['Graded Plantation A', 'Robusta Cherry', 'Fine Roasted Chicory'],
     partnerSince: '2004',
-    heroVideo: 'https://videos.pexels.com/video-files/2675510/2675510-hd_1920_1080_24fps.mp4',
+    heroVideo: '/videos/roastery-campus.mp4',
     heroImage: 'https://surprisecoffee.in/wp-content/uploads/2021/10/WhatsApp-Image-2021-10-11-at-11.47.43-AM.jpeg',
     description: 'Located at Plot No 1, 118, S.No.115/P, Hassan Growth Centre, KIADB Industrial Area. Our state-of-the-art in-house roasting facility houses precision profiling roasters with strict temperature curve controls and flat-bottom zipper packaging with one-way degassing valves to lock in aroma.',
     producerHighlight: {

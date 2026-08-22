@@ -8,7 +8,7 @@ import { motion } from 'framer-motion';
 export const LabBanner: React.FC = () => {
   const videoRef = useVideoInView({ threshold: 0.15 });
 
-  const labVideoSrc = 'https://videos.pexels.com/video-files/2675510/2675510-hd_1920_1080_24fps.mp4';
+  const labVideoSrc = '/videos/roastery-campus.mp4';
   const labPoster = 'https://surprisecoffee.in/wp-content/uploads/2021/10/WhatsApp-Image-2021-10-11-at-11.47.43-AM.jpeg';
 
   const locations = [

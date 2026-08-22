@@ -184,7 +184,7 @@ export const StorySplit: React.FC = () => {
             />
 
             <MicroVideoCard
-              videoSrc="https://videos.pexels.com/video-files/2675510/2675510-hd_1920_1080_24fps.mp4"
+              videoSrc="/videos/roastery-campus.mp4"
               poster="https://surprisecoffee.in/wp-content/uploads/2021/10/WhatsApp-Image-2021-10-11-at-11.38.57-AM.jpeg"
               category="Packaging Innovation"
               title="Flat-Bottom Freshness Zipper Pouches"
