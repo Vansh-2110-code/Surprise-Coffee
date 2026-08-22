@@ -164,7 +164,7 @@ export const StorySplit: React.FC = () => {
           {/* Right Column: Narrative Micro-Cards */}
           <div className="lg:col-span-7">
             <MicroVideoCard
-              videoSrc="https://videos.pexels.com/video-files/3015514/3015514-hd_1920_1080_24fps.mp4"
+              videoSrc="/videos/hero-video.mp4"
               poster="https://surprisecoffee.in/wp-content/uploads/2021/10/WhatsApp-Image-2021-10-23-at-1.17.48-PM.jpeg"
               category="The 17th Century Origin"
               title="Baba Budan & The 7 Sacred Seeds"

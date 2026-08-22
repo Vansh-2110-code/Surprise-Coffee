@@ -155,7 +155,7 @@ export const PRODUCTS: Product[] = [
       coarse: 'French Press, Percolator, Chemex, Cold Brew'
     },
     image: 'https://surprisecoffee.in/wp-content/uploads/2023/04/greater-n.png',
-    videoPreview: 'https://videos.pexels.com/video-files/3015514/3015514-hd_1920_1080_24fps.mp4',
+    videoPreview: '/videos/hero-video.mp4',
     badge: 'Signature Honey & Crema',
     flavorProfile: {
       acidity: 58,
@@ -235,7 +235,7 @@ export const PRODUCTS: Product[] = [
       coarse: 'French Press, Percolator, Chemex, Cold Brew'
     },
     image: 'https://surprisecoffee.in/wp-content/uploads/2023/04/flame-n.png',
-    videoPreview: 'https://videos.pexels.com/video-files/3015514/3015514-hd_1920_1080_24fps.mp4',
+    videoPreview: '/videos/hero-video.mp4',
     badge: '100% Bold Robusta',
     flavorProfile: {
       acidity: 30,
@@ -315,7 +315,7 @@ export const PRODUCTS: Product[] = [
       coarse: 'French Press'
     },
     image: 'https://surprisecoffee.in/wp-content/uploads/2022/10/200-web.png',
-    videoPreview: 'https://videos.pexels.com/video-files/3015514/3015514-hd_1920_1080_24fps.mp4',
+    videoPreview: '/videos/hero-video.mp4',
     badge: 'Daily Essential Pack',
     flavorProfile: {
       acidity: 45,
@@ -385,7 +385,7 @@ export const PRODUCTS: Product[] = [
     description: 'The ultimate bulk pack for true coffee lovers, bustling joint families, and boutique cafes. Slow drum-roasted to preserve every nuance of fragrant oils.',
     story: 'Packed in a heavy-duty foil bag with degassing valve and zip seal, guaranteeing bakery-fresh aroma cup after cup.',
     image: 'https://surprisecoffee.in/wp-content/uploads/2022/10/ult-web.png',
-    videoPreview: 'https://videos.pexels.com/video-files/3015514/3015514-hd_1920_1080_24fps.mp4',
+    videoPreview: '/videos/hero-video.mp4',
     badge: '1 Kg Ultimate Heritage Pack',
     flavorProfile: {
       acidity: 48,
@@ -457,7 +457,7 @@ export const PRODUCTS: Product[] = [
     description: 'Double your joy with two 500g pouches of authentic South Indian Filter Coffee. Sealed with fresh aroma-locks to ensure zero loss of volatility.',
     story: 'Crafted for daily double-tumbler drinkers who never want their morning filter kaapi ritual interrupted.',
     image: 'https://surprisecoffee.in/wp-content/uploads/2022/10/ggx2-web.png',
-    videoPreview: 'https://videos.pexels.com/video-files/3015514/3015514-hd_1920_1080_24fps.mp4',
+    videoPreview: '/videos/hero-video.mp4',
     badge: 'Save ₹39 • Twin 500g Pack',
     flavorProfile: {
       acidity: 45,
@@ -529,7 +529,7 @@ export const PRODUCTS: Product[] = [
     description: 'Our largest bundle: 1.5 kilograms of authentic South Indian Filter Coffee combining one 500g pouch and one 1Kg Ultimate bulk pack.',
     story: 'Unbeatable value for genuine filter kaapi devotees. Freshly dispatched direct from our Hassan Growth Centre roastery.',
     image: 'https://surprisecoffee.in/wp-content/uploads/2022/10/500-1-kg-web.png',
-    videoPreview: 'https://videos.pexels.com/video-files/3015514/3015514-hd_1920_1080_24fps.mp4',
+    videoPreview: '/videos/hero-video.mp4',
     badge: 'Save ₹52 • 1.5 Kg Grand Bundle',
     flavorProfile: {
       acidity: 46,
@@ -553,7 +553,7 @@ export const ORIGIN_REGIONS: OriginRegion[] = [
     harvestSeason: 'November – February (Arabica Peak)',
     keyVarietals: ['Selection 795', 'Chandragiri', 'Selection 9', 'Cauvery'],
     partnerSince: '2004 (BNR Legacy)',
-    heroVideo: 'https://videos.pexels.com/video-files/3015514/3015514-hd_1920_1080_24fps.mp4',
+    heroVideo: '/videos/hero-video.mp4',
     heroImage: 'https://surprisecoffee.in/wp-content/uploads/2021/10/WhatsApp-Image-2021-10-23-at-1.17.48-PM.jpeg',
     description: 'Legend tells that 17th-century Sufi saint Baba Budan smuggled seven raw coffee seeds in his beard from Yemen and planted them on the sacred Chandragiri hills of Chikmagalur. Today, these mist-shrouded high-altitude peaks produce India’s most aromatic, shade-grown Arabicas under canopies of silver oak, fig, and rosewood trees.',
     producerHighlight: {
