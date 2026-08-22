@@ -5,7 +5,6 @@ import { useCart, CURRENCIES, Currency } from '@/context/CartContext';
 import { useVideoContext } from '@/context/VideoContext';
 import { ShoppingBag, Search, Video, VideoOff, Menu, X, ChevronDown, Sparkles, Phone, Truck } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
-import Image from 'next/image';
 
 interface NavbarProps {
   onOpenSearch: () => void;
@@ -42,20 +41,20 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSearch }) => {
   return (
     <>
       <header
-        className={`fixed top-0 left-0 w-full z-50 transition-all duration-500 ${
+        className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${
           isScrolled
-            ? 'bg-onyx-950/90 backdrop-blur-md border-b border-amber-900/30 py-3 shadow-2xl'
-            : 'bg-gradient-to-b from-black/90 via-black/50 to-transparent py-5'
+            ? 'bg-onyx-950/95 backdrop-blur-md border-b border-amber-900/30 py-2.5 shadow-2xl'
+            : 'bg-gradient-to-b from-black/95 via-black/60 to-transparent py-3 sm:py-4'
         }`}
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+        <div className="w-full px-3 sm:px-6 lg:px-8 xl:px-10 flex items-center justify-between gap-2 sm:gap-4">
           {/* Brand Logo & Mark */}
           <a
             href="#"
-            className="group flex items-center space-x-3 focus:outline-none"
+            className="group flex items-center space-x-2.5 shrink-0 focus:outline-none"
             aria-label="Surprise Coffee Home"
           >
-            <div className="relative w-10 h-10 sm:w-11 sm:h-11 rounded-full overflow-hidden border border-gold-500/40 p-0.5 bg-black/60 shadow-lg group-hover:border-gold-400 transition-colors">
+            <div className="relative w-9 h-9 sm:w-10 sm:h-10 rounded-full overflow-hidden border border-gold-500/40 p-0.5 bg-black/60 shadow-lg group-hover:border-gold-400 transition-colors">
               <img
                 src="https://surprisecoffee.in/wp-content/uploads/2021/10/only-logo-vect-1024x992-1.png"
                 alt="Surprise Coffee Logo"
@@ -63,45 +62,58 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSearch }) => {
               />
             </div>
             <div className="flex flex-col items-start">
-              <div className="flex items-center space-x-1.5">
-                <span className="text-xl sm:text-2xl font-serif tracking-[0.18em] font-bold text-sand-50 uppercase group-hover:text-gold-400 transition-colors">
+              <div className="flex items-center space-x-1.5 leading-none">
+                <span className="text-lg sm:text-xl font-serif tracking-[0.16em] font-bold text-sand-50 uppercase group-hover:text-gold-400 transition-colors">
                   Surprise
                 </span>
-                <span className="text-[11px] uppercase tracking-[0.25em] text-gold-400 font-mono pl-1 border-l border-gold-500/40">
+                <span className="text-[10px] uppercase tracking-[0.2em] text-gold-400 font-mono pl-1 border-l border-gold-500/40">
                   Coffee
                 </span>
               </div>
-              <span className="text-[9px] tracking-super-wide text-sand-400/80 uppercase font-mono hidden sm:block">
+              <span className="text-[8px] sm:text-[9px] tracking-wider text-sand-400/80 uppercase font-mono hidden md:block mt-0.5">
                 Refresh Your Senses • Hassan, Karnataka
               </span>
             </div>
           </a>
 
-          {/* Desktop Navigation */}
-          <nav className="hidden lg:flex items-center space-x-7 text-xs uppercase tracking-super-wide font-medium text-sand-200">
+          {/* Desktop Navigation Links */}
+          <nav className="hidden xl:flex items-center space-x-5 2xl:space-x-7 text-[11px] 2xl:text-xs uppercase tracking-widest font-medium text-sand-200 shrink-0">
             {navLinks.map(link => (
               <a
                 key={link.label}
                 href={link.href}
-                className="relative py-1 hover:text-gold-300 transition-colors group"
+                className="relative py-1 hover:text-gold-300 transition-colors group whitespace-nowrap"
               >
                 {link.label}
-                <span className="absolute bottom-0 left-0 w-0 h-[1px] bg-gold-400 transition-all duration-300 group-hover:w-full" />
+                <span className="absolute bottom-0 left-0 w-0 h-[1.5px] bg-gold-400 transition-all duration-300 group-hover:w-full" />
               </a>
             ))}
           </nav>
 
-          {/* Right Action Icons & Direct Order Links */}
-          <div className="flex items-center space-x-3 sm:space-x-4">
+          {/* Mid-screen compact Navigation Links (1024px to 1280px) */}
+          <nav className="hidden lg:flex xl:hidden items-center space-x-4 text-[10.5px] uppercase tracking-wider font-medium text-sand-200 shrink-0">
+            {navLinks.slice(0, 4).map(link => (
+              <a
+                key={link.label}
+                href={link.href}
+                className="relative py-1 hover:text-gold-300 transition-colors whitespace-nowrap"
+              >
+                {link.label}
+              </a>
+            ))}
+          </nav>
+
+          {/* Right Action Controls */}
+          <div className="flex items-center space-x-2 sm:space-x-2.5 shrink-0">
             {/* Track Order Shiprocket Link */}
             <a
               href="https://surprisecoffee.shiprocket.co/"
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden md:inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-full bg-onyx-900 border border-white/10 text-[11px] font-mono uppercase tracking-wider text-sand-300 hover:text-gold-400 hover:border-gold-500/40 transition-colors"
+              className="hidden sm:inline-flex items-center space-x-1.5 px-2.5 py-1.5 rounded-full bg-onyx-900/90 border border-white/10 text-[10.5px] font-mono uppercase tracking-wider text-sand-300 hover:text-gold-400 hover:border-gold-500/40 transition-colors"
               title="Track Your Shipment via Shiprocket"
             >
-              <Truck className="w-3.5 h-3.5 text-gold-400" />
+              <Truck className="w-3 h-3 text-gold-400" />
               <span>Track Order</span>
             </a>
 
@@ -110,7 +122,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSearch }) => {
               href="https://wa.me/917829001007?text=Hello%20Surprise%20Coffee%20Team!%20I%20would%20like%20to%20know%20more%20about%20your%20coffee%20blends."
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden sm:inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-full bg-emerald-950/80 border border-emerald-500/40 text-[11px] font-mono uppercase tracking-wider text-emerald-300 hover:bg-emerald-900 transition-colors"
+              className="hidden sm:inline-flex items-center space-x-1.5 px-2.5 py-1.5 rounded-full bg-emerald-950/90 border border-emerald-500/40 text-[10.5px] font-mono uppercase tracking-wider text-emerald-300 hover:bg-emerald-900 transition-colors"
               title="Chat on WhatsApp"
             >
               <Phone className="w-3 h-3 text-emerald-400" />
@@ -120,25 +132,22 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSearch }) => {
             {/* Ambient Video Toggle */}
             <button
               onClick={toggleAmbientVideos}
-              className="p-2 text-sand-300 hover:text-gold-400 transition-colors rounded-full hover:bg-white/5 relative group focus:outline-none"
+              className="p-1.5 sm:p-2 text-sand-300 hover:text-gold-400 transition-colors rounded-full hover:bg-white/5 relative group focus:outline-none"
               title={isAmbientPaused ? 'Resume Ambient Video' : 'Pause Ambient Video'}
               aria-label="Toggle Ambient Background Video"
             >
               {isAmbientPaused ? (
-                <VideoOff className="w-4 h-4 text-amber-500" />
+                <VideoOff className="w-3.5 h-3.5 text-amber-500" />
               ) : (
-                <Video className="w-4 h-4" />
+                <Video className="w-3.5 h-3.5" />
               )}
-              <span className="absolute -bottom-8 left-1/2 -translate-x-1/2 px-2 py-0.5 text-[10px] uppercase font-mono tracking-wider bg-onyx-900 border border-white/10 text-sand-200 rounded whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none">
-                {isAmbientPaused ? 'Play Videos' : 'Pause Videos'}
-              </span>
             </button>
 
             {/* Currency Selector */}
             <div className="relative">
               <button
                 onClick={() => setIsCurrencyDropdownOpen(!isCurrencyDropdownOpen)}
-                className="flex items-center space-x-1 py-1 px-2.5 rounded text-xs font-mono tracking-wider text-sand-300 hover:text-sand-50 hover:bg-white/5 border border-white/10 transition-colors"
+                className="flex items-center space-x-1 py-1 px-2 rounded text-[11px] font-mono tracking-wider text-sand-300 hover:text-sand-50 hover:bg-white/5 border border-white/10 transition-colors"
                 aria-label="Select Currency"
               >
                 <span>{currency}</span>
@@ -177,19 +186,19 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSearch }) => {
             {/* Search Trigger */}
             <button
               onClick={onOpenSearch}
-              className="p-2 text-sand-300 hover:text-gold-400 transition-colors rounded-full hover:bg-white/5 focus:outline-none"
+              className="p-1.5 sm:p-2 text-sand-300 hover:text-gold-400 transition-colors rounded-full hover:bg-white/5 focus:outline-none"
               aria-label="Search catalog"
             >
-              <Search className="w-4 h-4" />
+              <Search className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
             </button>
 
             {/* Cart Drawer Trigger */}
             <button
               onClick={openCart}
-              className="relative p-2.5 text-sand-50 bg-gold-600/20 hover:bg-gold-500/30 border border-gold-500/40 rounded-full transition-all focus:outline-none group shadow-lg"
+              className="relative p-2 sm:p-2.5 text-sand-50 bg-gold-600/20 hover:bg-gold-500/30 border border-gold-500/40 rounded-full transition-all focus:outline-none group shadow-lg"
               aria-label="Open Shopping Bag"
             >
-              <ShoppingBag className="w-4 h-4 text-gold-400 group-hover:scale-110 transition-transform" />
+              <ShoppingBag className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-gold-400 group-hover:scale-110 transition-transform" />
               {itemCount > 0 && (
                 <span className="absolute -top-1 -right-1 w-4 h-4 bg-gold-400 text-onyx-950 text-[10px] font-mono font-bold rounded-full flex items-center justify-center animate-bounce">
                   {itemCount}
@@ -200,7 +209,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSearch }) => {
             {/* Mobile Menu Toggle */}
             <button
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="lg:hidden p-2 text-sand-300 hover:text-sand-50 focus:outline-none"
+              className="xl:hidden p-1.5 sm:p-2 text-sand-300 hover:text-sand-50 focus:outline-none"
               aria-label="Toggle Navigation Menu"
             >
               {isMobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
@@ -209,7 +218,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSearch }) => {
         </div>
       </header>
 
-      {/* Mobile Drawer Menu */}
+      {/* Mobile / Compact Drawer Menu */}
       <AnimatePresence>
         {isMobileMenuOpen && (
           <motion.div
@@ -217,9 +226,9 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSearch }) => {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.3 }}
-            className="lg:hidden fixed top-[72px] left-0 w-full bg-onyx-950/95 border-b border-white/10 backdrop-blur-2xl z-40 px-6 py-8"
+            className="xl:hidden fixed top-[60px] sm:top-[68px] left-0 w-full bg-onyx-950/98 border-b border-white/10 backdrop-blur-2xl z-40 px-6 py-6"
           >
-            <div className="flex flex-col space-y-5 text-sm font-mono uppercase tracking-widest text-sand-200">
+            <div className="flex flex-col space-y-4 text-xs sm:text-sm font-mono uppercase tracking-widest text-sand-200">
               {navLinks.map(link => (
                 <a
                   key={link.label}
@@ -231,12 +240,12 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSearch }) => {
                   <Sparkles className="w-3.5 h-3.5 text-gold-400/60" />
                 </a>
               ))}
-              <div className="pt-4 flex flex-col gap-3">
+              <div className="pt-3 flex flex-col gap-2.5">
                 <a
                   href="https://surprisecoffee.shiprocket.co/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full py-3 bg-onyx-900 border border-white/15 text-center text-xs font-mono uppercase tracking-widest text-sand-200 rounded flex items-center justify-center space-x-2"
+                  className="w-full py-2.5 bg-onyx-900 border border-white/15 text-center text-xs font-mono uppercase tracking-widest text-sand-200 rounded flex items-center justify-center space-x-2"
                 >
                   <Truck className="w-4 h-4 text-gold-400" />
                   <span>Track Order (Shiprocket)</span>
@@ -245,7 +254,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSearch }) => {
                   href="https://wa.me/917829001007?text=Hello%20Surprise%20Coffee%20Team!%20I%20would%20like%20to%20order."
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full py-3 bg-emerald-900/80 border border-emerald-500/50 text-center text-xs font-mono uppercase tracking-widest text-emerald-200 rounded flex items-center justify-center space-x-2"
+                  className="w-full py-2.5 bg-emerald-900/80 border border-emerald-500/50 text-center text-xs font-mono uppercase tracking-widest text-emerald-200 rounded flex items-center justify-center space-x-2"
                 >
                   <Phone className="w-4 h-4 text-emerald-400" />
                   <span>Order via WhatsApp (+91 7829 001 007)</span>
