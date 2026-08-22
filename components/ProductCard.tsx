@@ -1,9 +1,8 @@
 'use client';
 
-import React, { useState, useRef } from 'react';
+import React, { useState } from 'react';
 import { Product } from '@/data/coffeeData';
 import { useCart, GrindOption, BagOption } from '@/context/CartContext';
-import { useVideoContext } from '@/context/VideoContext';
 import { Plus, Eye, Check, Sparkles, Phone } from 'lucide-react';
 import { motion } from 'framer-motion';
 
@@ -14,26 +13,8 @@ interface ProductCardProps {
 
 export const ProductCard: React.FC<ProductCardProps> = ({ product, onQuickView }) => {
   const { addToCart, formatPrice } = useCart();
-  const { isAmbientPaused, reduceMotion } = useVideoContext();
-  const [isHovered, setIsHovered] = useState(false);
   const [selectedGrind, setSelectedGrind] = useState<GrindOption>('Traditional Filter Grind');
   const [isAddedRecently, setIsAddedRecently] = useState(false);
-  const videoRef = useRef<HTMLVideoElement | null>(null);
-
-  const handleMouseEnter = () => {
-    setIsHovered(true);
-    if (videoRef.current && !isAmbientPaused && !reduceMotion) {
-      videoRef.current.currentTime = 0;
-      videoRef.current.play().catch(() => {});
-    }
-  };
-
-  const handleMouseLeave = () => {
-    setIsHovered(false);
-    if (videoRef.current) {
-      videoRef.current.pause();
-    }
-  };
 
   const handleQuickAdd = (e: React.MouseEvent) => {
     e.stopPropagation();
@@ -51,33 +32,16 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onQuickView }
   return (
     <div
       className="group relative bg-onyx-900 border border-white/10 hover:border-gold-500/60 transition-all duration-500 flex flex-col justify-between overflow-hidden rounded-sm cursor-pointer shadow-lg hover:shadow-2xl hover:-translate-y-1"
-      onMouseEnter={handleMouseEnter}
-      onMouseLeave={handleMouseLeave}
       onClick={() => onQuickView(product)}
     >
       {/* Top Media Container */}
       <div className="relative w-full aspect-square bg-onyx-950/80 p-4 flex items-center justify-center overflow-hidden">
-        {/* Still Image */}
+        {/* Still Product Image - Always Visible */}
         <img
           src={product.image}
           alt={product.name}
-          className={`w-full h-full object-contain p-2 transition-all duration-500 group-hover:scale-105 ${
-            isHovered && !isAmbientPaused && !reduceMotion ? 'opacity-20' : 'opacity-100'
-          }`}
+          className="w-full h-full object-contain p-2 transition-transform duration-500 group-hover:scale-105 opacity-100"
           loading="lazy"
-        />
-
-        {/* Hover Micro-Video */}
-        <video
-          ref={videoRef}
-          src={product.videoPreview}
-          loop
-          muted
-          playsInline
-          preload="none"
-          className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-700 pointer-events-none ${
-            isHovered && !isAmbientPaused && !reduceMotion ? 'opacity-70' : 'opacity-0'
-          }`}
         />
 
         {/* Dark Vignette Gradients */}
@@ -90,7 +54,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onQuickView }
               {product.badge}
             </span>
           ) : (
-            <span className="px-2 py-0.5 bg-onyx-950/85 backdrop-blur-md border border-white/15 text-sand-300 text-[10px] font-mono tracking-wider rounded-sm">
+            <span className="px-2.5 py-0.5 bg-onyx-950/85 backdrop-blur-md border border-white/15 text-sand-300 text-[10px] font-mono tracking-wider rounded-sm">
               {product.blendRatio}
             </span>
           )}
